@@ -12,7 +12,7 @@ p.note{font-size:11.5px;color:#666;margin:8px 0 0;line-height:1.45}
 <p class="sub">My placement, informed by Gartner (2025), Forrester (Q4 2026) and IDC (2026) reports and vendor announcements</p>
 <div class="legend"><span><i class="dot" style="background:#257de0"></i>Full contract management platform</span><span><i class="dot" style="background:#f47230"></i>Contracting add-on to a broader platform</span></div>
 <svg id="c" width="816" height="560" viewBox="0 0 816 560"></svg>
-<p class="note">Directional only, not an official analyst ranking. Microsoft 365 Copilot's Legal Agent in Word isn't plotted: it redlines but isn't a contract management system.</p>
+<p class="note">Directional only, not an official analyst ranking.</p>
 </div><script>
 const s=document.getElementById('c'),ns='http://www.w3.org/2000/svg';
 const L=70,T=10,W=720,H=480; const x=v=>L+v/10*W, y=v=>T+H-v/10*H;
@@ -27,8 +27,8 @@ q.forEach(([t,a,b])=>el('text',{x:a,y:b,'font-size':13,'font-weight':600,fill:'#
 el('text',{x:L+W/2,y:T+H+34,'text-anchor':'middle','font-size':14,fill:'#191919'},'Completeness of vision  →');
 el('text',{x:-(T+H/2),y:L-24,transform:'rotate(-90)','text-anchor':'middle','font-size':14,fill:'#191919'},'Ability to execute  →');
 const B='#257de0',O='#f47230';
-const d=[['Icertis',7.0,8.8,B,'r','(we may already use this)'],['Ironclad',8.8,7.6,B,'l'],['Sirion',8.2,6.7,B,'l'],['Agiloft',5.7,5.9,B,'r'],['Malbek',3.4,3.2,B,'r'],
-['DocuSign',4.2,8.0,O,'l'],['Workday',7.2,3.9,O,'r','(we already run this)']];
+const d=[['Icertis',7.6,8.8,B,'r','(we may already use this)'],['Ironclad',8.8,7.6,B,'l'],['Sirion',8.2,6.7,B,'l'],['Agiloft',6.4,6.0,B,'r'],['Malbek',5.5,5.4,B,'r'],
+['DocuSign',5.6,8.0,O,'r'],['Workday',7.2,3.9,O,'r','(we already run this)']];
 d.forEach(([n,vx,vy,c,side,extra])=>{
  el('circle',{cx:x(vx),cy:y(vy),r:8,fill:c,stroke:'#fff','stroke-width':2});
  const tx=side==='r'?x(vx)+14:x(vx)-14, an=side==='r'?'start':'end';
